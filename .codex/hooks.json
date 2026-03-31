@@ -1,0 +1,14 @@
+{
+  "SessionStart": [
+    {
+      "type": "command",
+      "command": "bash .codex/hooks/inject-state.sh"
+    }
+  ],
+  "Stop": [
+    {
+      "type": "command",
+      "command": "bash .codex/hooks/check-output-format.sh"
+    }
+  ]
+}
